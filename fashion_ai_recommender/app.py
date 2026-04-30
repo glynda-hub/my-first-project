@@ -23,7 +23,7 @@ def detect_skin_tone(avg_color):
 
 def get_recommendation(skin_tone):
 
-    # ELEGANT STYLE
+    # ELEGANT STYL
     if skin_tone == "light":
         return {
             "style": "Elegant Style",
