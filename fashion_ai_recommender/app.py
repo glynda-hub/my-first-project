@@ -9,7 +9,6 @@ app = Flask(__name__)
 mp_face = mp.solutions.face_detection
 face_detection = mp_face.FaceDetection(model_selection=0)
 
-# 🧠 SKIN TONE ANIQLASH
 def detect_skin_tone(avg_color):
     b, g, r = avg_color
 
@@ -22,7 +21,6 @@ def detect_skin_tone(avg_color):
     else:
         return "dark"
 
-# 🎨 STYLE + COLOR LOGIC
 def get_recommendation(skin_tone):
 
     # ELEGANT STYLE
